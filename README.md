@@ -2,7 +2,7 @@
 
 Eine Datenbank, bei der Einträge im LocalStorage gespeichert werden.
 
-🔗 **Live-Demo:** [https://gregorhml.github.io/uebung_5/index.html](https://gregorhml.github.io/uebung_5/index.html)
+🔗 **Live-Demo:** [https://gregorhml.github.io/Database/](https://gregorhml.github.io/Database/)
 
 ## Über das Projekt
 Dieses Projekt ist mein erstes Projekt, in welchem ich mit dem LocalStorage arbeite
